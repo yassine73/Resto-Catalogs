@@ -1,0 +1,41 @@
+/* Shared print base: every menu is a stack of fixed A4 sheets. */
+@page { size: A4; margin: 0; }
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { background: #cfcac2; }
+
+.sheet {
+  width: 210mm;
+  height: 297mm;
+  margin: 10mm auto;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 6px 30px rgba(0, 0, 0, .25);
+  break-after: page;
+  page-break-after: always;
+}
+.sheet:last-of-type { break-after: auto; page-break-after: auto; }
+
+[lang="ar"], .ar { direction: rtl; unicode-bidi: isolate; }
+
+.toolbar {
+  position: fixed; right: 18px; bottom: 18px; z-index: 10;
+  display: flex; gap: 8px; font: 500 14px/1 system-ui, sans-serif;
+}
+.toolbar a, .toolbar button {
+  border: 0; border-radius: 999px; padding: 12px 18px; cursor: pointer;
+  background: #1c1c1c; color: #fff; text-decoration: none; font: inherit;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, .3);
+}
+.toolbar a { background: #fff; color: #1c1c1c; }
+
+@media screen and (max-width: 860px) {
+  .sheet { zoom: .45; margin: 6mm auto; }
+}
+
+@media print {
+  body { background: none; }
+  .sheet { margin: 0; box-shadow: none; }
+  .toolbar { display: none; }
+}

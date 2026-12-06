@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Snack Al Baraka — Menu imprimable</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Cairo:wght@600;800&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/print.css">
+<style>
+  :root { --red:#d7261e; --yellow:#ffc21a; --black:#151515; --cream:#fff7e6; }
+  .sheet { background:var(--cream); color:var(--black); font-family:'Barlow Condensed',sans-serif; font-size:12pt; line-height:1.15;
+    display:flex; flex-direction:column; }
+  .ar, [lang="ar"] { font-family:'Cairo',sans-serif; }
+
+  header { flex-shrink:0; background:var(--red); color:#fff; padding:6mm 11mm 5mm; position:relative; overflow:hidden; }
+  header::after { content:""; position:absolute; right:-18mm; top:-22mm; width:80mm; height:80mm; border-radius:50%; background:var(--yellow); }
+  header .wrap { position:relative; z-index:1; display:flex; justify-content:space-between; align-items:center; }
+  h1 { font-family:'Anton',sans-serif; font-size:38pt; line-height:.9; letter-spacing:.01em; text-transform:uppercase; }
+  h1 small { display:block; margin-bottom:1.5mm; font-size:15pt; color:var(--yellow); letter-spacing:.12em; }
+  .ar-name { font-weight:800; font-size:30pt; color:var(--black); line-height:1.1; text-align:center; }
+  .ar-name small { display:block; font-size:12pt; font-weight:600; }
+    .strip { flex-shrink:0; background:var(--black); color:var(--yellow); display:flex; justify-content:space-between; padding:1.8mm 11mm; font-weight:700; font-size:12pt; letter-spacing:.06em; text-transform:uppercase; }
+
+  main { flex:1; min-height:0; padding:4.5mm 9mm 4mm; display:grid; grid-template-columns:1fr 1fr; gap:3.6mm 6mm; align-content:space-between; }
+  .card { background:#fff; border:1.2mm solid var(--black); border-radius:4mm; padding:2.6mm 4mm 2.2mm; box-shadow:1.6mm 1.6mm 0 var(--black); }
+  .card.wide { grid-column:span 2; }
+  .card h2 { display:flex; justify-content:space-between; align-items:center; font-family:'Anton',sans-serif; font-weight:400; text-transform:uppercase; font-size:16pt; color:var(--red); border-bottom:.8mm solid var(--yellow); padding-bottom:.6mm; margin-bottom:1mm; }
+  .card h2 .ar { color:var(--black); font-size:15pt; font-weight:800; }
+
+  table { width:100%; border-collapse:collapse; }
+  th { font-weight:700; font-size:9.5pt; text-transform:uppercase; letter-spacing:.05em; color:#fff; background:var(--black); padding:.8mm 1.5mm; text-align:center; }
+  th:first-child { text-align:left; background:none; }
+  td { padding:.75mm 1.5mm; border-bottom:.25mm dashed #c9c1b0; vertical-align:middle; }
+  tr:last-child td { border-bottom:0; }
+  td.n { font-weight:700; font-size:12pt; white-space:nowrap; }
+  td.n .d { white-space:normal; }
+  td.n .d { display:block; font-weight:500; font-size:9pt; line-height:1.05; color:#6b6458; }
+  td.a { text-align:right; font-weight:600; font-size:11pt; white-space:nowrap; }
+  td.p { text-align:center; font-weight:700; font-size:12.5pt; white-space:nowrap; width:13mm; }
+  td.p.hot { color:var(--red); }
+
+  .tacos-note { margin-top:1.5mm; font-size:9.5pt; color:#6b6458; }
+  .combo { grid-column:span 2; background:var(--yellow); border:1.2mm solid var(--black); border-radius:4mm; box-shadow:1.6mm 1.6mm 0 var(--black);
+    display:grid; grid-template-columns:auto 1fr auto; align-items:center; gap:6mm; padding:2mm 6mm; }
+  .combo .t { font-family:'Anton',sans-serif; font-size:20pt; text-transform:uppercase; color:var(--red); line-height:1; }
+  .combo .d { font-weight:600; font-size:12.5pt; }
+  .combo .d .ar { display:block; font-size:11pt; }
+  .combo .p { font-family:'Anton',sans-serif; font-size:26pt; background:var(--red); color:#fff; padding:1mm 5mm; border-radius:3mm; transform:rotate(-3deg); }
+
+  footer { flex-shrink:0; background:var(--black); color:#fff; padding:2.5mm 11mm; display:flex; justify-content:space-between; align-items:center; font-size:12pt; font-weight:600; }
+  footer .tel { font-family:'Anton',sans-serif; color:var(--yellow); font-size:20pt; letter-spacing:.04em; }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <header>
+    <div class="wrap">
+      <h1><small>Snack · Fast-Food</small>Al Baraka</h1>
+      <div class="ar-name" lang="ar">سناك البركة<small>أكلات سريعة</small></div>
+    </div>
+  </header>
+  <div class="strip"><span>Sur place</span><span>★</span><span>À emporter</span><span>★</span><span>Livraison</span></div>
+
+  <main>
+    <div class="card">
+      <h2>Tacos <span class="ar" lang="ar">طاكوس</span></h2>
+      <table>
+        <tr><th></th><th></th><th>M</th><th>L</th><th>XL</th></tr>
+        <tr><td class="n">Poulet</td><td class="a" lang="ar">دجاج</td><td class="p">30</td><td class="p">40</td><td class="p">55</td></tr>
+        <tr><td class="n">Viande Hachée</td><td class="a" lang="ar">لحم مفروم</td><td class="p">32</td><td class="p">42</td><td class="p">58</td></tr>
+        <tr><td class="n">Cordon Bleu</td><td class="a" lang="ar">كوردون بلو</td><td class="p">32</td><td class="p">42</td><td class="p">58</td></tr>
+        <tr><td class="n">Mixte</td><td class="a" lang="ar">مخلط</td><td class="p">35</td><td class="p">45</td><td class="p hot">60</td></tr>
+      </table>
+      <div class="tacos-note">Frites &amp; sauce fromagère incluses · Sauces au choix</div>
+    </div>
+
+    <div class="card">
+      <h2>Sandwichs <span class="ar" lang="ar">صندويتشات</span></h2>
+      <table>
+        <tr><th></th><th></th><th>½</th><th>Complet</th></tr>
+        <tr><td class="n">Kefta</td><td class="a" lang="ar">كفتة</td><td class="p">15</td><td class="p">25</td></tr>
+        <tr><td class="n">Poulet Grillé</td><td class="a" lang="ar">دجاج مشوي</td><td class="p">15</td><td class="p">25</td></tr>
+        <tr><td class="n">Merguez</td><td class="a" lang="ar">مركاز</td><td class="p">15</td><td class="p">25</td></tr>
+        <tr><td class="n">Thon</td><td class="a" lang="ar">تون</td><td class="p">12</td><td class="p">20</td></tr>
+        <tr><td class="n">Mixte Spécial<span class="d">Kefta, poulet, œuf, fromage</span></td><td class="a" lang="ar">مخلط</td><td class="p">20</td><td class="p hot">35</td></tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>Panini <span class="ar" lang="ar">بانيني</span></h2>
+      <table>
+        <tr><td class="n">Poulet Fromage</td><td class="a" lang="ar">دجاج بالفرماج</td><td class="p">25</td></tr>
+        <tr><td class="n">Viande Hachée</td><td class="a" lang="ar">لحم مفروم</td><td class="p">28</td></tr>
+        <tr><td class="n">Thon Fromage</td><td class="a" lang="ar">تون بالفرماج</td><td class="p">22</td></tr>
+        <tr><td class="n">Végétarien</td><td class="a" lang="ar">بالخضر</td><td class="p">20</td></tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>Pizzas <span class="ar" lang="ar">بيتزا</span></h2>
+      <table>
+        <tr><th></th><th></th><th>Moy.</th><th>Grande</th></tr>
+        <tr><td class="n">Margherita</td><td class="a" lang="ar">مارغريتا</td><td class="p">30</td><td class="p">45</td></tr>
+        <tr><td class="n">Poulet</td><td class="a" lang="ar">دجاج</td><td class="p">40</td><td class="p">60</td></tr>
+        <tr><td class="n">Viande Hachée</td><td class="a" lang="ar">لحم مفروم</td><td class="p">40</td><td class="p">60</td></tr>
+        <tr><td class="n">Fruits de Mer</td><td class="a" lang="ar">فواكه البحر</td><td class="p">50</td><td class="p hot">75</td></tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>Plats <span class="ar" lang="ar">أطباق</span></h2>
+      <table>
+        <tr><td class="n">Assiette Kefta<span class="d">Frites, riz, salade</span></td><td class="a" lang="ar">طبسيل كفتة</td><td class="p">45</td></tr>
+        <tr><td class="n">Assiette Poulet<span class="d">Frites, riz, salade</span></td><td class="a" lang="ar">طبسيل دجاج</td><td class="p">45</td></tr>
+        <tr><td class="n">Brochettes Mixtes<span class="d">6 brochettes, frites</span></td><td class="a" lang="ar">قطبان مخلط</td><td class="p">55</td></tr>
+        <tr><td class="n">Omelette Fromage</td><td class="a" lang="ar">أومليط بالفرماج</td><td class="p">25</td></tr>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>Petits Creux <span class="ar" lang="ar">شهيوات</span></h2>
+      <table>
+        <tr><td class="n">Harira + Chebakia</td><td class="a" lang="ar">حريرة</td><td class="p">12</td></tr>
+        <tr><td class="n">Msemen Farci<span class="d">Kefta, oignon, épices</span></td><td class="a" lang="ar">مسمن معمر</td><td class="p">15</td></tr>
+        <tr><td class="n">Harcha Fromage</td><td class="a" lang="ar">حرشة بالفرماج</td><td class="p">10</td></tr>
+        <tr><td class="n">Frites Maison</td><td class="a" lang="ar">فريت</td><td class="p">12</td></tr>
+      </table>
+    </div>
+
+    <div class="card wide">
+      <h2>Boissons &amp; Jus <span class="ar" lang="ar">المشروبات والعصائر</span></h2>
+      <table>
+        <tr>
+          <td class="n">Jus d’Orange</td><td class="a" lang="ar">ليمون</td><td class="p">12</td>
+          <td class="n">Jus d’Avocat</td><td class="a" lang="ar">أفوكا</td><td class="p">20</td>
+          <td class="n">Panaché</td><td class="a" lang="ar">بناشي</td><td class="p">18</td>
+        </tr>
+        <tr>
+          <td class="n">Soda 33 cl</td><td class="a" lang="ar">مشروب غازي</td><td class="p">8</td>
+          <td class="n">Eau 50 cl</td><td class="a" lang="ar">ماء</td><td class="p">5</td>
+          <td class="n">Thé à la Menthe</td><td class="a" lang="ar">أتاي</td><td class="p">8</td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="combo">
+      <div class="t">Menu<br>Baraka</div>
+      <div class="d">Tacos L ou Sandwich complet + frites + soda 33 cl
+        <span class="ar" lang="ar">طاكوس أو صندويتش + فريت + مشروب غازي</span></div>
+      <div class="p">45 DH</div>
+    </div>
+  </main>
+
+  <footer>
+    <span>Prix en dirhams (DH) · Ouvert 7j/7 · 11h – 02h</span>
+    <span class="tel">☎ 06 00 00 00 00</span>
+  </footer>
+</div>
+
+<div class="toolbar"><a href="../../">← Menus</a><button onclick="print()">Imprimer / PDF</button></div>
+</body>
+</html>

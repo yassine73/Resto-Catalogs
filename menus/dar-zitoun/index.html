@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dar Zitoun — Menu imprimable</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/print.css">
+<style>
+  :root { --paper:#f7efdf; --green:#1f4a3d; --gold:#b8893a; --terra:#a5472c; --ink:#2a241c; --muted:#6d6252; }
+  .sheet { background: var(--green)
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='36'%3E%3Cg fill='none' stroke='%23c9a14a' stroke-width='1.3'%3E%3Crect x='9' y='9' width='18' height='18'/%3E%3Crect x='9' y='9' width='18' height='18' transform='rotate(45 18 18)'/%3E%3C/g%3E%3Ccircle cx='18' cy='18' r='2.6' fill='%23c9a14a'/%3E%3Ccircle cx='0' cy='0' r='2' fill='%23c9a14a'/%3E%3Ccircle cx='36' cy='0' r='2' fill='%23c9a14a'/%3E%3Ccircle cx='0' cy='36' r='2' fill='%23c9a14a'/%3E%3Ccircle cx='36' cy='36' r='2' fill='%23c9a14a'/%3E%3C/svg%3E"); }
+  .paper { position:absolute; inset:9mm; background:var(--paper); color:var(--ink);
+    font-family:'Cormorant Garamond',Georgia,serif; font-size:11.5pt; line-height:1.25; padding:12mm 13mm 10mm;
+    display:flex; flex-direction:column; justify-content:space-between; }
+  .paper::before { content:""; position:absolute; inset:3mm; border:0.6pt solid var(--gold); pointer-events:none; }
+  .paper::after { content:""; position:absolute; inset:4.2mm; border:0.3pt solid var(--gold); pointer-events:none; }
+
+  header { text-align:center; }
+  .logo { display:block; width:30mm; height:37.5mm; margin:0 auto 3mm; }
+  h1 { font-family:'Cinzel',serif; font-weight:700; letter-spacing:.22em; font-size:30pt; color:var(--green); line-height:1; }
+  .ar-title { font-family:'Amiri',serif; font-size:18pt; color:var(--terra); margin-top:1mm; }
+  .sub { font-style:italic; color:var(--muted); font-size:11pt; }
+
+  .sec { margin-top:0; }
+  h2 { display:flex; align-items:center; gap:4mm; justify-content:center; font-family:'Cinzel',serif; font-weight:500; letter-spacing:.2em; font-size:14pt; color:var(--green); }
+  h2::before, h2::after { content:""; flex:1; height:.6pt; background:linear-gradient(90deg,transparent,var(--gold)); }
+  h2::after { background:linear-gradient(90deg,var(--gold),transparent); }
+  h2 .ar { font-family:'Amiri',serif; letter-spacing:0; color:var(--terra); font-size:15pt; font-weight:700; }
+  h2 .star { color:var(--gold); font-size:10pt; }
+
+  .items { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:5mm 10mm; margin-top:5mm; }
+  .items.one { grid-template-columns:1fr; }
+  .it .l1 { display:flex; align-items:baseline; gap:2.5mm; }
+  .it .fr { font-weight:700; font-size:12.5pt; white-space:nowrap; }
+  .it .dots { flex:1; min-width:6mm; height:3pt; align-self:center; transform:translateY(1pt);
+    background:radial-gradient(circle, var(--gold) .55pt, transparent .7pt) left center / 3.2pt 3pt repeat-x; }
+  .it .p { color:var(--green); font-family:'Cinzel',serif; font-weight:700; font-size:10.5pt; white-space:nowrap; }
+  .it .l2 { display:grid; grid-template-columns:minmax(0,1fr) auto; column-gap:4mm; align-items:baseline; margin-top:.3mm; }
+  .it .d { font-style:italic; color:var(--muted); font-size:10.5pt; }
+  .it .ar { font-family:'Amiri',serif; color:var(--terra); font-size:12pt; white-space:nowrap; }
+  .box { margin-top:0; border:1pt solid var(--gold); background:rgba(31,74,61,.06); padding:5mm 7mm; display:grid; grid-template-columns:1fr auto; gap:2mm 8mm; align-items:center; }
+  .box h3 { font-family:'Cinzel',serif; color:var(--green); font-size:13pt; letter-spacing:.12em; }
+  .box h3 .ar { font-family:'Amiri',serif; letter-spacing:0; color:var(--terra); margin-left:3mm; }
+  .box p { font-style:italic; color:var(--muted); font-size:10.5pt; }
+  .box .big { font-family:'Cinzel',serif; color:var(--terra); font-size:20pt; font-weight:700; grid-row:span 2; }
+
+  .cols { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:0 10mm; }
+  .cols .items { grid-template-columns:minmax(0,1fr); }
+
+  .foot { text-align:center; color:var(--muted); }
+  .foot .orn { display:flex; align-items:center; gap:3mm; color:var(--gold); font-size:9pt; margin-bottom:2mm; }
+  .foot .orn::before, .foot .orn::after { content:""; flex:1; height:.6pt; background:var(--gold); }
+  .foot .ar { display:block; font-family:'Amiri',serif; font-size:13pt; color:var(--green); line-height:1.4; }
+  .foot .fr { display:block; font-style:italic; font-size:11pt; }
+  .foot .addr { display:block; margin-top:2mm; font-family:'Cinzel',serif; font-size:8.5pt; letter-spacing:.12em; color:var(--green); }
+  .pg { text-align:center; }
+  .logo.mini { width:11mm; height:13.75mm; margin:0 auto 1.5mm; }
+  .pg-name { font-family:'Cinzel',serif; color:var(--green); letter-spacing:.25em; font-size:10pt; }
+  .pg-name span { font-family:'Amiri',serif; letter-spacing:0; color:var(--terra); font-size:12pt; }
+</style>
+</head>
+<body>
+
+<!-- ============ PAGE 1 ============ -->
+<div class="sheet"><div class="paper">
+  <header>
+    <svg class="logo" viewBox="0 0 120 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dar Zitoun">
+  <defs>
+    <path id="lf" d="M0 0 C4 -3.4 11 -3.4 15 0 C11 3.4 4 3.4 0 0Z"/>
+    <path id="st" d="M0 -5 L1.3 -1.3 L5 0 L1.3 1.3 L0 5 L-1.3 1.3 L-5 0 L-1.3 -1.3Z"/>
+  </defs>
+  <path d="M24 146 V82 A42 42 0 1 1 96 82 V146" fill="none" stroke="#b8893a" stroke-width="1.6"/>
+  <path d="M29.5 146 V81.3 A37 37 0 1 1 90.5 81.3 V146" fill="none" stroke="#b8893a" stroke-width=".7"/>
+  <path d="M16 146 H104" stroke="#b8893a" stroke-width="1.6"/>
+  <use href="#st" x="60" y="33" fill="#b8893a"/>
+  <use href="#st" x="60" y="33" fill="#b8893a" transform="rotate(45 60 33)"/>
+  <g fill="#1f4a3d">
+    <path d="M52 138 C46 112 70 84 66 56" fill="none" stroke="#1f4a3d" stroke-width="1.8" stroke-linecap="round"/>
+    <use href="#lf" transform="translate(51 127) rotate(-150)"/>
+    <use href="#lf" transform="translate(51.5 121) rotate(-30)"/>
+    <use href="#lf" transform="translate(54 110) rotate(-155)"/>
+    <use href="#lf" transform="translate(56 103) rotate(-28)"/>
+    <use href="#lf" transform="translate(60 92) rotate(-152)"/>
+    <use href="#lf" transform="translate(62 84) rotate(-35)"/>
+    <use href="#lf" transform="translate(64.5 74) rotate(-148)"/>
+    <use href="#lf" transform="translate(65.5 66) rotate(-42)"/>
+    <use href="#lf" transform="translate(66 63) rotate(-128)"/>
+    <use href="#lf" transform="translate(66 56) rotate(-90)"/>
+  </g>
+  <g fill="#6b7a2e">
+    <ellipse cx="61" cy="117" rx="3.4" ry="4.4" transform="rotate(-20 61 117)"/>
+    <ellipse cx="48" cy="100" rx="3.4" ry="4.4" transform="rotate(20 48 100)"/>
+    <ellipse cx="70.5" cy="93" rx="3.4" ry="4.4" transform="rotate(-20 70.5 93)"/>
+  </g>
+</svg>
+    <h1>DAR ZITOUN</h1>
+    <div class="ar-title" lang="ar">دار الزيتون</div>
+    <div class="sub">Cuisine marocaine traditionnelle · Médina</div>
+  </header>
+
+  <div class="sec">
+    <h2><span class="star">✦</span>Entrées &amp; Soupes<span class="ar" lang="ar">المقبلات</span><span class="star">✦</span></h2>
+    <div class="items">
+      <div class="it"><div class="l1"><span class="fr">Harira</span><span class="dots"></span><span class="p">35 DH</span></div><div class="l2"><span class="d">Lentilles, pois chiches, dattes &amp; chebakia</span><span class="ar" lang="ar" dir="rtl">حريرة</span></div></div>
+      <div class="it"><div class="l1"><span class="fr">Bissara</span><span class="dots"></span><span class="p">30 DH</span></div><div class="l2"><span class="d">Fèves, huile d’olive, cumin, paprika</span><span class="ar" lang="ar" dir="rtl">بيصارة</span></div></div>
+      <div class="it"><div class="l1"><span class="fr">Salades Marocaines</span><span class="dots"></span><span class="p">55 DH</span></div><div class="l2"><span class="d">Assortiment de sept salades cuites</span><span class="ar" lang="ar" dir="rtl">سلاطة مغربية</span></div></div>
+      <div class="it"><div class="l1"><span class="fr">Zaalouk</span><span class="dots"></span><span class="p">35 DH</span></div><div class="l2"><span class="d">Aubergines fumées, tomate, ail</span><span class="ar" lang="ar" dir="rtl">زعلوك</span></div></div>
+      <div class="it"><div class="l1"><span class="fr">Taktouka</span><span class="dots"></span><span class="p">35 DH</span></div><div class="l2"><span class="d">Poivrons grillés &amp; tomates épicées</span><span class="ar" lang="ar" dir="rtl">تكتوكة</span></div></div>
+      <div class="it"><div class="l1"><span class="fr">Briouates Mixtes</span><span class="dots"></span><span class="p">50 DH</span></div><div class="l2"><span class="d">Kefta, poulet &amp; fromage — 6 pièces</span><span class="ar" lang="ar" dir="rtl">بريوات</span></div></div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2><span class="star">✦</span>Nos Tajines<span class="ar" lang="ar">الطواجن</span><span class="star">✦</span></h2>
+    <div class="items">
+      <div class="it"><div class="l1"><span class="fr">Agneau aux Pruneaux</span><span class="dots"></span><span class="p">120 DH</span></div><div class="l2"><span class="d">Amandes grillées, sésame, cannelle</span><span class="ar" lang="ar" dir="rtl">لحم بالبرقوق</span></div></div>
+      <div class="it"><div class="l1"><span class="fr">Poulet Citron &amp; Olives</span><span class="dots"></span><span class="p">95 DH</span></div><div class="l2"><span class="d">Citron confit, safran, gingembre</span><span class="ar" lang="ar" dir="rtl">دجاج بالحامض</span></div></div>
+      <div class="it"><div class="l1"><span class="fr">Kefta aux Œufs</span><span class="dots"></span><span class="p">80 DH</span></div><div class="l2"><span class="d">Boulettes épicées, sauce tomate</span><span class="ar" lang="ar" dir="rtl">كفتة بالبيض</span></div></div>
+      <div class="it"><div class="l1"><span class="fr">Bœuf aux Petits Pois</span><span class="dots"></span><span class="p">100 DH</span></div><div class="l2"><span class="d">Artichauts &amp; petits pois de saison</span><span class="ar" lang="ar" dir="rtl">لحم بالجلبانة</span></div></div>
+      <div class="it"><div class="l1"><span class="fr">Tajine de Poisson</span><span class="dots"></span><span class="p">110 DH</span></div><div class="l2"><span class="d">Chermoula, pommes de terre, poivrons</span><span class="ar" lang="ar" dir="rtl">طاجين الحوت</span></div></div>
+      <div class="it"><div class="l1"><span class="fr">Tajine aux Légumes</span><span class="dots"></span><span class="p">70 DH</span></div><div class="l2"><span class="d">Légumes du marché, ras el hanout</span><span class="ar" lang="ar" dir="rtl">طاجين بالخضر</span></div></div>
+    </div>
+  </div>
+
+  <div class="box">
+    <h3>Tanjia Marrakchia <span class="ar" lang="ar">طنجية مراكشية</span></h3>
+    <span class="big">140 DH</span>
+    <p>Jarret de veau mijoté toute la nuit dans les cendres du hammam : cumin, smen, citron confit. Sur commande la veille.</p>
+  </div>
+
+  <div class="foot"><div class="orn">✦</div><span class="ar" lang="ar" dir="rtl">جميع الأطباق تقدم مع خبز الدار</span><span class="fr">Tous nos plats sont servis avec du pain maison</span></div>
+</div></div>
+
+<!-- ============ PAGE 2 ============ -->
+<div class="sheet"><div class="paper">
+  <header class="pg"><svg class="logo mini" viewBox="0 0 120 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dar Zitoun">
+  <defs>
+    <path id="lf" d="M0 0 C4 -3.4 11 -3.4 15 0 C11 3.4 4 3.4 0 0Z"/>
+    <path id="st" d="M0 -5 L1.3 -1.3 L5 0 L1.3 1.3 L0 5 L-1.3 1.3 L-5 0 L-1.3 -1.3Z"/>
+  </defs>
+  <path d="M24 146 V82 A42 42 0 1 1 96 82 V146" fill="none" stroke="#b8893a" stroke-width="1.6"/>
+  <path d="M29.5 146 V81.3 A37 37 0 1 1 90.5 81.3 V146" fill="none" stroke="#b8893a" stroke-width=".7"/>
+  <path d="M16 146 H104" stroke="#b8893a" stroke-width="1.6"/>
+  <use href="#st" x="60" y="33" fill="#b8893a"/>
+  <use href="#st" x="60" y="33" fill="#b8893a" transform="rotate(45 60 33)"/>
+  <g fill="#1f4a3d">
+    <path d="M52 138 C46 112 70 84 66 56" fill="none" stroke="#1f4a3d" stroke-width="1.8" stroke-linecap="round"/>
+    <use href="#lf" transform="translate(51 127) rotate(-150)"/>
+    <use href="#lf" transform="translate(51.5 121) rotate(-30)"/>
+    <use href="#lf" transform="translate(54 110) rotate(-155)"/>
+    <use href="#lf" transform="translate(56 103) rotate(-28)"/>
+    <use href="#lf" transform="translate(60 92) rotate(-152)"/>
+    <use href="#lf" transform="translate(62 84) rotate(-35)"/>
+    <use href="#lf" transform="translate(64.5 74) rotate(-148)"/>
+    <use href="#lf" transform="translate(65.5 66) rotate(-42)"/>
+    <use href="#lf" transform="translate(66 63) rotate(-128)"/>
+    <use href="#lf" transform="translate(66 56) rotate(-90)"/>
+  </g>
+  <g fill="#6b7a2e">
+    <ellipse cx="61" cy="117" rx="3.4" ry="4.4" transform="rotate(-20 61 117)"/>
+    <ellipse cx="48" cy="100" rx="3.4" ry="4.4" transform="rotate(20 48 100)"/>
+    <ellipse cx="70.5" cy="93" rx="3.4" ry="4.4" transform="rotate(-20 70.5 93)"/>
+  </g>
+</svg><div class="pg-name">DAR ZITOUN · <span lang="ar" dir="rtl">دار الزيتون</span></div></header>
+
+  <div class="sec">
+    <h2><span class="star">✦</span>Couscous<span class="ar" lang="ar">الكسكس</span><span class="star">✦</span></h2>
+    <div class="items">
+      <div class="it"><div class="l1"><span class="fr">Couscous aux 7 Légumes</span><span class="dots"></span><span class="p">85 DH</span></div><div class="l2"><span class="d">Bœuf ou poulet au choix</span><span class="ar" lang="ar" dir="rtl">كسكس بسبع خضاري</span></div></div>
+      <div class="it"><div class="l1"><span class="fr">Couscous Tfaya</span><span class="dots"></span><span class="p">110 DH</span></div><div class="l2"><span class="d">Agneau, oignons caramélisés, raisins</span><span class="ar" lang="ar" dir="rtl">كسكس بالتفاية</span></div></div>
+      <div class="it"><div class="l1"><span class="fr">Couscous Royal</span><span class="dots"></span><span class="p">130 DH</span></div><div class="l2"><span class="d">Agneau, poulet &amp; merguez</span><span class="ar" lang="ar" dir="rtl">كسكس ملكي</span></div></div>
+      <div class="it"><div class="l1"><span class="fr">Seffa Medfouna</span><span class="dots"></span><span class="p">95 DH</span></div><div class="l2"><span class="d">Vermicelles sucrés, poulet caché, amandes</span><span class="ar" lang="ar" dir="rtl">سفة مدفونة</span></div></div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2><span class="star">✦</span>Pastillas &amp; Spécialités<span class="ar" lang="ar">البسطيلة</span><span class="star">✦</span></h2>
+    <div class="items">
+      <div class="it"><div class="l1"><span class="fr">Pastilla au Poulet</span><span class="dots"></span><span class="p">90 DH</span></div><div class="l2"><span class="d">Feuille de warqa, amandes, cannelle</span><span class="ar" lang="ar" dir="rtl">بسطيلة الدجاج</span></div></div>
+      <div class="it"><div class="l1"><span class="fr">Pastilla Fruits de Mer</span><span class="dots"></span><span class="p">120 DH</span></div><div class="l2"><span class="d">Crevettes, calamars, vermicelles</span><span class="ar" lang="ar" dir="rtl">بسطيلة الحوت</span></div></div>
+      <div class="it"><div class="l1"><span class="fr">Rfissa</span><span class="dots"></span><span class="p">95 DH</span></div><div class="l2"><span class="d">Msemen effiloché, poulet beldi, lentilles</span><span class="ar" lang="ar" dir="rtl">رفيسة</span></div></div>
+      <div class="it"><div class="l1"><span class="fr">Méchoui d’Agneau</span><span class="dots"></span><span class="p">160 DH</span></div><div class="l2"><span class="d">Épaule rôtie lentement, sel au cumin</span><span class="ar" lang="ar" dir="rtl">مشوي</span></div></div>
+    </div>
+  </div>
+
+  <div class="box">
+    <h3>Le Couscous du Vendredi <span class="ar" lang="ar">كسكس الجمعة</span></h3>
+    <span class="big">75 DH</span>
+    <p>Une tradition familiale. Servi chaque vendredi à partir de midi, jusqu’à épuisement.</p>
+  </div>
+
+  <div class="cols">
+    <div class="sec">
+      <h2><span class="star">✦</span>Desserts<span class="ar" lang="ar">الحلويات</span></h2>
+      <div class="items">
+        <div class="it"><div class="l1"><span class="fr">Pastilla au Lait</span><span class="dots"></span><span class="p">40 DH</span></div><div class="l2"><span class="d">Crème à la fleur d’oranger</span><span class="ar" lang="ar" dir="rtl">بسطيلة بالحليب</span></div></div>
+        <div class="it"><div class="l1"><span class="fr">Oranges à la Cannelle</span><span class="dots"></span><span class="p">25 DH</span></div><div class="l2"><span class="d">Eau de fleur d’oranger</span><span class="ar" lang="ar" dir="rtl">ليمون بالقرفة</span></div></div>
+        <div class="it"><div class="l1"><span class="fr">Assiette de Gâteaux</span><span class="dots"></span><span class="p">45 DH</span></div><div class="l2"><span class="d">Cornes de gazelle, ghriba, chebakia</span><span class="ar" lang="ar" dir="rtl">حلويات مغربية</span></div></div>
+        <div class="it"><div class="l1"><span class="fr">Sellou</span><span class="dots"></span><span class="p">30 DH</span></div><div class="l2"><span class="d">Farine grillée, amandes, sésame</span><span class="ar" lang="ar" dir="rtl">سلو</span></div></div>
+      </div>
+    </div>
+    <div class="sec">
+      <h2><span class="star">✦</span>Boissons<span class="ar" lang="ar">المشروبات</span></h2>
+      <div class="items">
+        <div class="it"><div class="l1"><span class="fr">Thé à la Menthe</span><span class="dots"></span><span class="p">20 DH</span></div><div class="l2"><span class="d">Théière pour deux : 35 DH</span><span class="ar" lang="ar" dir="rtl">أتاي بالنعناع</span></div></div>
+        <div class="it"><div class="l1"><span class="fr">Café / Nous-Nous</span><span class="dots"></span><span class="p">15 DH</span></div><div class="l2"><span class="d">Expresso ou moitié lait</span><span class="ar" lang="ar" dir="rtl">قهوة / نص نص</span></div></div>
+        <div class="it"><div class="l1"><span class="fr">Jus d’Orange Frais</span><span class="dots"></span><span class="p">20 DH</span></div><div class="l2"><span class="d">Pressé à la commande</span><span class="ar" lang="ar" dir="rtl">عصير الليمون</span></div></div>
+        <div class="it"><div class="l1"><span class="fr">Eau Minérale</span><span class="dots"></span><span class="p">10 DH</span></div><div class="l2"><span class="d">Plate ou gazeuse · 50 cl</span><span class="ar" lang="ar" dir="rtl">ماء معدني</span></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="foot">
+    <div class="orn">✦</div>
+    <span class="ar" lang="ar" dir="rtl">مرحبا بكم — المرجو إخبارنا بأي حساسية غذائية</span>
+    <span class="fr">Bienvenue — merci de nous signaler toute allergie</span>
+    <span class="addr">12, Derb Zitoun · Médina &nbsp;|&nbsp; Tous les jours, 12h – 23h</span>
+  </div>
+</div></div>
+
+<div class="toolbar"><a href="../../">← Menus</a><button onclick="print()">Imprimer / PDF</button></div>
+</body>
+</html>

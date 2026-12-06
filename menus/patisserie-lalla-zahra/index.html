@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pâtisserie Lalla Zahra — Menu imprimable</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,500&family=Nunito+Sans:ital,wght@0,400;0,700;1,400&family=Aref+Ruqaa:wght@700&family=Noto+Naskh+Arabic:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/print.css">
+<style>
+  :root { --cream:#fffaf3; --rose:#e8b4ab; --rose-d:#b86a5f; --pista:#93ad78; --choc:#4a2c2a; --muted:#8a756f; }
+  .sheet { background:var(--cream); color:var(--choc); font-family:'Nunito Sans',sans-serif; font-size:10pt; line-height:1.3;
+    display:flex; flex-direction:column; padding:11mm 12mm 7mm; gap:6mm; }
+  .ar, [lang="ar"] { font-family:'Noto Naskh Arabic',serif; }
+  .sheet::before { content:""; position:absolute; inset:5mm; border:.5pt solid var(--rose); border-radius:4mm; pointer-events:none; }
+
+  header { text-align:center; flex-shrink:0; }
+  .ruqaa { font-family:'Aref Ruqaa',serif; font-size:30pt; color:var(--rose-d); line-height:1.1; }
+  h1 { font-family:'Playfair Display',serif; font-weight:600; font-size:30pt; line-height:1; }
+  h1 em { font-weight:500; color:var(--pista); }
+  header .sub { margin-top:1.5mm; font-size:8.5pt; letter-spacing:.32em; text-transform:uppercase; color:var(--muted); }
+
+  .feature { flex-shrink:0; display:grid; grid-template-columns:1.15fr 1fr; height:84mm; border-radius:4mm; overflow:hidden; background:var(--choc); color:var(--cream); }
+  .feature .img { background:url(../../assets/img/briouat-sweet.jpg) center / cover; }
+  .feature .txt { padding:6mm 7mm; display:flex; flex-direction:column; justify-content:center; }
+  .feature .k { font-size:8pt; letter-spacing:.25em; text-transform:uppercase; color:var(--rose); }
+  .feature h2 { font-family:'Playfair Display',serif; font-style:italic; font-weight:500; font-size:24pt; line-height:1.05; margin-top:1.5mm; }
+  .feature h2 .ar { display:block; font-style:normal; font-size:14pt; color:var(--rose); margin-top:1mm; }
+  .feature p { font-size:10.5pt; opacity:.9; margin-top:2.5mm; }
+  .feature .pr { font-family:'Playfair Display',serif; font-size:19pt; color:var(--rose); margin-top:2.5mm; }
+  .feature .pr small { font-family:'Nunito Sans',sans-serif; font-size:9pt; color:var(--cream); opacity:.8; }
+
+  .cards { flex-shrink:0; display:grid; grid-template-columns:repeat(4,1fr); gap:4mm; }
+  .card { background:#fff; border-radius:3mm; overflow:hidden; border:.3mm solid #f0d9d3; text-align:center; }
+  .card .img { height:46mm; background-size:cover; background-position:center; }
+  .card .c { padding:2mm 2mm 2.4mm; }
+  .card b { display:block; font-family:'Playfair Display',serif; font-weight:600; font-size:11.5pt; }
+  .card .ar { display:block; color:var(--rose-d); font-size:10.5pt; line-height:1.4; }
+  .card .pr { font-weight:700; color:var(--pista); font-size:9.5pt; }
+
+  .lists { flex:1; min-height:0; display:grid; grid-template-columns:1.2fr 1fr; gap:8mm; }
+  h3 { font-family:'Playfair Display',serif; font-weight:600; font-size:15pt; display:flex; align-items:baseline; gap:2.5mm; margin-bottom:1.5mm; }
+  h3 .ar { font-size:12pt; color:var(--rose-d); font-weight:700; }
+  h3::after { content:""; flex:1; height:.4mm; background:var(--rose); align-self:center; }
+  .row { display:flex; align-items:baseline; gap:2mm; padding:2mm 0; border-bottom:.3mm dotted var(--rose); }
+  .row:last-child { border-bottom:0; }
+  .row b { font-weight:700; white-space:nowrap; }
+  .row .ar { color:var(--rose-d); font-size:9.5pt; white-space:nowrap; }
+  .row .sp { flex:1; }
+  .row .pr { font-weight:700; color:var(--choc); white-space:nowrap; }
+  .row .u { font-weight:400; color:var(--muted); font-size:8.5pt; }
+
+  .order { margin-top:3mm; background:var(--pista); color:#fff; border-radius:3mm; padding:3mm 4mm; font-size:9.3pt; }
+  .order b { display:block; font-family:'Playfair Display',serif; font-size:12pt; }
+  .order .ar { display:block; font-size:10pt; }
+
+  footer { flex-shrink:0; text-align:center; font-size:8.8pt; color:var(--muted); }
+  footer .cr { display:block; margin-top:1mm; font-size:6.3pt; }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <header>
+    <div class="ruqaa" lang="ar" dir="rtl">حلويات للا زهرة</div>
+    <h1>Pâtisserie <em>Lalla Zahra</em></h1>
+    <div class="sub">Pâtisserie marocaine traditionnelle · Salon de thé</div>
+  </header>
+
+  <section class="feature">
+    <div class="img" role="img" aria-label="Briouates aux amandes"></div>
+    <div class="txt">
+      <span class="k">La spécialité de la maison</span>
+      <h2>Briouates aux Amandes &amp; Rose <span class="ar" lang="ar" dir="rtl">بريوات باللوز</span></h2>
+      <p>Feuille de warqa croustillante, pâte d’amandes à la fleur d’oranger, trempée dans le miel, parsemée d’amandes effilées et de pétales de rose.</p>
+      <div class="pr">200 DH <small>/ kg · 10 DH la pièce</small></div>
+    </div>
+  </section>
+
+  <section class="cards">
+    <div class="card"><div class="img" style="background-image:url(../../assets/img/cornes-gazelle.jpg); background-position:25% 30%"></div><div class="c"><b>Cornes de Gazelle</b><span class="ar" lang="ar" dir="rtl">كعب الغزال</span><span class="pr">220 DH / kg</span></div></div>
+    <div class="card"><div class="img" style="background-image:url(../../assets/img/chebakia.jpg)"></div><div class="c"><b>Chebakia</b><span class="ar" lang="ar" dir="rtl">شباكية</span><span class="pr">90 DH / kg</span></div></div>
+    <div class="card"><div class="img" style="background-image:url(../../assets/img/msemen-ghrayef.jpg)"></div><div class="c"><b>Msemen Maison</b><span class="ar" lang="ar" dir="rtl">مسمن</span><span class="pr">5 DH / pièce</span></div></div>
+    <div class="card"><div class="img" style="background-image:url(../../assets/img/tea-dates.jpg)"></div><div class="c"><b>Thé &amp; Dattes</b><span class="ar" lang="ar" dir="rtl">أتاي وتمر</span><span class="pr">15 DH</span></div></div>
+  </section>
+
+  <section class="lists">
+    <div>
+      <h3>Au Kilo <span class="ar" lang="ar" dir="rtl">بالكيلو</span></h3>
+      <div class="row"><b>Ghriba aux Amandes</b><span class="ar" lang="ar" dir="rtl">غريبة باللوز</span><span class="sp"></span><span class="pr">160 <span class="u">DH</span></span></div>
+      <div class="row"><b>Ghriba Bahla</b><span class="ar" lang="ar" dir="rtl">غريبة البهلة</span><span class="sp"></span><span class="pr">100 <span class="u">DH</span></span></div>
+      <div class="row"><b>Fekkas aux Raisins</b><span class="ar" lang="ar" dir="rtl">فقاص</span><span class="sp"></span><span class="pr">110 <span class="u">DH</span></span></div>
+      <div class="row"><b>Mhancha</b><span class="ar" lang="ar" dir="rtl">المحنشة</span><span class="sp"></span><span class="pr">240 <span class="u">DH</span></span></div>
+      <div class="row"><b>Sellou</b><span class="ar" lang="ar" dir="rtl">سلو</span><span class="sp"></span><span class="pr">120 <span class="u">DH</span></span></div>
+      <div class="row"><b>Assortiment Royal</b><span class="ar" lang="ar" dir="rtl">تشكيلة ملكية</span><span class="sp"></span><span class="pr">260 <span class="u">DH</span></span></div>
+    </div>
+    <div>
+      <h3>Salon de Thé <span class="ar" lang="ar" dir="rtl">صالون الشاي</span></h3>
+      <div class="row"><b>Thé à la Menthe</b><span class="sp"></span><span class="pr">12 / 30 <span class="u">DH</span></span></div>
+      <div class="row"><b>Café · Nous-Nous</b><span class="sp"></span><span class="pr">12 <span class="u">DH</span></span></div>
+      <div class="row"><b>Lait aux Amandes</b><span class="sp"></span><span class="pr">20 <span class="u">DH</span></span></div>
+      <div class="row"><b>Assiette Dégustation</b><span class="sp"></span><span class="pr">45 <span class="u">DH</span></span></div>
+      <div class="order"><b>Mariages, fiançailles &amp; fêtes</b>Plateaux sur mesure, commande 48 h à l’avance.<span class="ar" lang="ar" dir="rtl">نقبل الطلبات للأعراس والمناسبات</span></div>
+    </div>
+  </section>
+
+  <footer>
+    Rue des Orangers · Tous les jours 9h – 21h · Prix en dirhams
+    <span class="cr">Photos Wikimedia Commons : Dahbi fatima zahrae (CC BY-SA 4.0) · Rui Ornelas (CC BY 2.0) · Indif (CC BY-SA 3.0) · Aharoon12 (CC BY-SA 3.0)</span>
+  </footer>
+</div>
+
+<div class="toolbar"><a href="../../">← Menus</a><button onclick="print()">Imprimer / PDF</button></div>
+</body>
+</html>

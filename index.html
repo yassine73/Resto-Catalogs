@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resto Catalogs — Menus marocains imprimables</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:'Inter',system-ui,sans-serif; background:#f4f1ec; color:#1b1b1b; }
+  .wrap { max-width:1180px; margin:0 auto; padding:64px 24px 80px; }
+  h1 { font-family:'Fraunces',serif; font-size:clamp(2.2rem,5vw,3.4rem); font-weight:600; }
+  .lead { color:#666; margin-top:10px; max-width:620px; line-height:1.55; }
+  .grid { margin-top:44px; display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:28px; }
+  .card { background:#fff; border-radius:14px; overflow:hidden; border:1px solid #e4dfd6; display:flex; flex-direction:column; }
+  .card a.thumb { display:block; background:#e9e4dc; padding:18px; }
+  .card img { display:block; width:100%; aspect-ratio:210/297; object-fit:cover; box-shadow:0 8px 24px rgba(0,0,0,.18); transition:transform .25s; }
+  .card a.thumb:hover img { transform:scale(1.03); }
+  .meta { padding:16px 18px 18px; flex:1; display:flex; flex-direction:column; }
+  .meta h2 { font-size:1.05rem; font-weight:600; }
+  .meta p { color:#777; font-size:.88rem; margin-top:4px; flex:1; }
+  .meta .spec { font-size:.75rem; color:#999; margin-top:8px; }
+  .actions { display:flex; gap:8px; margin-top:14px; }
+  .actions a { flex:1; text-align:center; text-decoration:none; font-size:.85rem; font-weight:500; padding:9px; border-radius:8px; border:1px solid #1b1b1b; color:#1b1b1b; }
+  .actions a.pdf { background:#1b1b1b; color:#fff; }
+  footer { margin-top:56px; color:#999; font-size:.85rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Resto Catalogs</h1>
+  <p class="lead">Menus marocains prêts à imprimer : format A4, bilingues français / arabe, prix en dirhams. Chaque menu est une page HTML que l’on peut imprimer directement ou télécharger en PDF.</p>
+
+  <div class="grid">
+    <div class="card">
+      <a class="thumb" href="menus/ftour-dar-yasmine/"><img src="assets/thumbs/ftour-dar-yasmine.png" alt="Menu Ftour Dar Yasmine"></a>
+      <div class="meta"><h2>Ftour Dar Yasmine · فطور رمضان</h2><p>Menu Ftour Ramadan : formules beldi &amp; royal, harira, chebakia, briouates.</p><span class="spec">A4 · 1 page · <b style="color:#b86a5f">avec photos</b></span>
+        <div class="actions"><a href="menus/ftour-dar-yasmine/">Voir</a><a class="pdf" href="pdf/ftour-dar-yasmine.pdf" download>PDF</a></div></div>
+    </div>
+    <div class="card">
+      <a class="thumb" href="menus/auberge-ait-atlas/"><img src="assets/thumbs/auberge-ait-atlas.png" alt="Menu Auberge Aït Atlas"></a>
+      <div class="meta"><h2>Auberge Aït Atlas · نزل آيت الأطلس</h2><p>Cuisine berbère au feu de bois : méchoui, tajines, medfouna, petit-déjeuner.</p><span class="spec">A4 · 1 page · <b style="color:#b86a5f">avec photos</b></span>
+        <div class="actions"><a href="menus/auberge-ait-atlas/">Voir</a><a class="pdf" href="pdf/auberge-ait-atlas.pdf" download>PDF</a></div></div>
+    </div>
+    <div class="card">
+      <a class="thumb" href="menus/patisserie-lalla-zahra/"><img src="assets/thumbs/patisserie-lalla-zahra.png" alt="Menu Pâtisserie Lalla Zahra"></a>
+      <div class="meta"><h2>Pâtisserie Lalla Zahra · حلويات للا زهرة</h2><p>Pâtisserie &amp; salon de thé : cornes de gazelle, chebakia, briouates aux amandes.</p><span class="spec">A4 · 1 page · <b style="color:#b86a5f">avec photos</b></span>
+        <div class="actions"><a href="menus/patisserie-lalla-zahra/">Voir</a><a class="pdf" href="pdf/patisserie-lalla-zahra.pdf" download>PDF</a></div></div>
+    </div>
+    <div class="card">
+      <a class="thumb" href="menus/dar-zitoun/"><img src="assets/thumbs/dar-zitoun.png" alt="Menu Dar Zitoun"></a>
+      <div class="meta"><h2>Dar Zitoun · دار الزيتون</h2><p>Restaurant traditionnel : tajines, couscous, pastilla. Cadre zellige vert et or.</p><span class="spec">A4 · 2 pages</span>
+        <div class="actions"><a href="menus/dar-zitoun/">Voir</a><a class="pdf" href="pdf/dar-zitoun.pdf" download>PDF</a></div></div>
+    </div>
+    <div class="card">
+      <a class="thumb" href="menus/snack-al-baraka/"><img src="assets/thumbs/snack-al-baraka.png" alt="Menu Snack Al Baraka"></a>
+      <div class="meta"><h2>Snack Al Baraka · سناك البركة</h2><p>Fast-food marocain : tacos, sandwichs, pizzas, msemen. Rouge &amp; jaune, très lisible.</p><span class="spec">A4 · 1 page</span>
+        <div class="actions"><a href="menus/snack-al-baraka/">Voir</a><a class="pdf" href="pdf/snack-al-baraka.pdf" download>PDF</a></div></div>
+    </div>
+    <div class="card">
+      <a class="thumb" href="menus/cafe-nour/"><img src="assets/thumbs/cafe-nour.png" alt="Menu Café Nour"></a>
+      <div class="meta"><h2>Café Nour · مقهى النور</h2><p>Petit-déjeuner : formules beldi &amp; fassi, msemen, beghrir, jus frais. Doux et lumineux.</p><span class="spec">A4 · 1 page</span>
+        <div class="actions"><a href="menus/cafe-nour/">Voir</a><a class="pdf" href="pdf/cafe-nour.pdf" download>PDF</a></div></div>
+    </div>
+    <div class="card">
+      <a class="thumb" href="menus/al-bahr/"><img src="assets/thumbs/al-bahr.png" alt="Menu Al Bahr"></a>
+      <div class="meta"><h2>Al Bahr · مشاوي البحر</h2><p>Grillades de poisson : marché du jour au kilo, tajine de poisson, plateau du pêcheur.</p><span class="spec">A4 · 1 page</span>
+        <div class="actions"><a href="menus/al-bahr/">Voir</a><a class="pdf" href="pdf/al-bahr.pdf" download>PDF</a></div></div>
+    </div>
+  </div>
+
+  <footer>Restaurants, plats et prix fictifs, créés pour un portfolio. Photos : Wikimedia Commons, licences libres — voir <a href="CREDITS.md">CREDITS.md</a>.</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Auberge Aït Atlas — Menu imprimable</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Work+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Noto+Kufi+Arabic:wght@500;700&family=Noto+Sans+Tifinagh&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/print.css">
+<style>
+  :root { --earth:#2e1d14; --terra:#b5542c; --ochre:#e0a458; --sand:#f3e7d4; --ink:#2e1d14; --muted:#7d6553; }
+  .sheet { background:var(--sand); color:var(--ink); font-family:'Work Sans',sans-serif; font-size:10pt; line-height:1.3; display:flex; flex-direction:column; }
+  .ar, [lang="ar"] { font-family:'Noto Kufi Arabic',sans-serif; }
+
+  header { flex-shrink:0; background:var(--earth); color:var(--sand); display:grid; grid-template-columns:auto 1fr auto; align-items:center; gap:6mm; padding:7mm 11mm 6mm;
+    border-bottom:2.5mm solid var(--terra); position:relative; }
+  header::after { content:""; position:absolute; left:0; right:0; bottom:-5mm; height:2.5mm;
+    background:repeating-linear-gradient(90deg, var(--ochre) 0 4mm, transparent 4mm 6mm, var(--earth) 6mm 10mm, transparent 10mm 12mm); }
+  .yaz { width:22mm; height:22mm; border-radius:50%; border:.8mm solid var(--ochre); display:grid; place-items:center;
+    font-family:'Noto Sans Tifinagh',sans-serif; font-size:30pt; color:var(--ochre); line-height:1; }
+  h1 { font-family:'Rozha One',serif; font-weight:400; font-size:34pt; line-height:.95; letter-spacing:.01em; }
+  header .sub { color:var(--ochre); font-size:9.5pt; letter-spacing:.18em; text-transform:uppercase; margin-top:1.5mm; }
+  header .ar-t { font-size:17pt; font-weight:700; color:var(--ochre); text-align:right; line-height:1.4; }
+  header .ar-t small { display:block; font-size:9pt; font-weight:500; color:var(--sand); }
+
+  .body { flex:1; min-height:0; display:grid; grid-template-columns:68mm 1fr; gap:7mm; padding:9mm 11mm 5mm; }
+  .stack { display:grid; grid-template-rows:1.25fr 1fr 1fr; gap:4mm; }
+  .shot { position:relative; border-radius:2mm; overflow:hidden; background-size:cover; background-position:center; }
+  .shot span { position:absolute; left:0; bottom:0; right:0; padding:5mm 3.5mm 2.5mm; color:#fff; font-weight:700; font-size:10pt;
+    background:linear-gradient(transparent, rgba(46,29,20,.85)); }
+  .shot span em { display:block; font-style:normal; font-weight:400; font-size:8.5pt; color:var(--ochre); }
+
+  .text { display:flex; flex-direction:column; justify-content:space-between; }
+  h2 { font-family:'Rozha One',serif; font-weight:400; font-size:17pt; color:var(--terra); display:flex; justify-content:space-between; align-items:baseline;
+    border-bottom:.6mm solid var(--earth); padding-bottom:.6mm; margin-bottom:1.5mm; }
+  h2 .ar { font-size:12pt; font-weight:700; color:var(--earth); }
+  .row { display:grid; grid-template-columns:1fr auto; column-gap:3mm; padding:1.2mm 0; border-bottom:.3mm dashed #cdb89c; }
+  .row:last-child { border-bottom:0; }
+  .row b { font-weight:700; font-size:10.5pt; }
+  .row b .ar { font-weight:500; font-size:9pt; color:var(--terra); margin-left:1.5mm; }
+  .row .pr { font-weight:700; color:var(--terra); white-space:nowrap; }
+  .row .d { grid-column:1 / -1; color:var(--muted); font-size:8.8pt; font-style:italic; }
+  .tag { display:inline-block; font-size:7pt; font-weight:700; letter-spacing:.08em; text-transform:uppercase; background:var(--ochre); color:var(--earth); border-radius:1mm; padding:.2mm 1.5mm; margin-left:1.5mm; vertical-align:middle; }
+
+  .breakfast { flex-shrink:0; margin:0 11mm 5mm; display:grid; grid-template-columns:1fr 1fr 1.25fr; height:38mm; border-radius:2mm; overflow:hidden; }
+  .breakfast .shot { border-radius:0; }
+  .breakfast .txt { background:var(--terra); color:#fff; padding:4mm 5mm; display:flex; flex-direction:column; justify-content:center; }
+  .breakfast h3 { font-family:'Rozha One',serif; font-weight:400; font-size:15pt; line-height:1; }
+  .breakfast h3 .ar { display:block; font-size:10pt; color:var(--sand); margin-top:1mm; }
+  .breakfast p { font-size:8.8pt; margin-top:1.5mm; opacity:.95; }
+  .breakfast .pr { font-family:'Rozha One',serif; font-size:19pt; color:var(--sand); margin-top:1mm; }
+
+  footer { flex-shrink:0; background:var(--earth); color:var(--sand); padding:2.6mm 11mm; display:flex; justify-content:space-between; align-items:center; font-size:8.8pt; gap:5mm; }
+  footer .ar { color:var(--ochre); font-size:10pt; }
+  .credits { flex-shrink:0; text-align:center; font-size:6.3pt; color:var(--muted); padding:1mm 11mm 1.6mm; background:var(--earth); color:#a48b75; }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <header>
+    <div class="yaz" aria-hidden="true">ⵣ</div>
+    <div>
+      <h1>Auberge Aït Atlas</h1>
+      <div class="sub">Cuisine berbère · Cuite au feu de bois</div>
+    </div>
+    <div class="ar-t" lang="ar" dir="rtl">نزل آيت الأطلس<small>مطبخ أمازيغي أصيل</small></div>
+  </header>
+
+  <div class="body">
+    <div class="stack">
+      <div class="shot" style="background-image:url(../../assets/img/mechoui.jpg)"><span>Méchoui au feu de bois<em>Sur commande, la veille</em></span></div>
+      <div class="shot" style="background-image:url(../../assets/img/tajine.jpg)"><span>Tajine de l’Auberge<em>Notre plat signature</em></span></div>
+      <div class="shot" style="background-image:url(../../assets/img/medfouna.jpg)"><span>Medfouna<em>La « pizza berbère » farcie</em></span></div>
+    </div>
+
+    <div class="text">
+      <section>
+        <h2>Soupes &amp; Entrées <span class="ar" lang="ar" dir="rtl">الشوربة والمقبلات</span></h2>
+        <div class="row"><b>Harira de l’Auberge <span class="ar" lang="ar" dir="rtl">حريرة</span></b><span class="pr">20 DH</span><span class="d">Lentilles, pois chiches, vermicelles, coriandre</span></div>
+        <div class="row"><b>Bissara à l’huile d’argan <span class="ar" lang="ar" dir="rtl">بيصارة</span></b><span class="pr">18 DH</span><span class="d">Fèves séchées, cumin, piment doux</span></div>
+        <div class="row"><b>Salade Berbère <span class="ar" lang="ar" dir="rtl">شلاظة</span></b><span class="pr">25 DH</span><span class="d">Tomate, oignon, concombre, olives, menthe</span></div>
+      </section>
+
+      <section>
+        <h2>Du Feu de Bois <span class="ar" lang="ar" dir="rtl">على نار الحطب</span></h2>
+        <div class="row"><b>Méchoui d’Agneau <span class="ar" lang="ar" dir="rtl">مشوي</span><span class="tag">Sur commande</span></b><span class="pr">150 DH</span><span class="d">Agneau entier rôti lentement, sel au cumin · prix par personne</span></div>
+        <div class="row"><b>Tajine de l’Auberge <span class="ar" lang="ar" dir="rtl">طاجين الدار</span></b><span class="pr">90 DH</span><span class="d">Agneau, poulet, kefta et légumes de la vallée</span></div>
+        <div class="row"><b>Tajine Agneau &amp; Amandes <span class="ar" lang="ar" dir="rtl">لحم باللوز</span></b><span class="pr">95 DH</span><span class="d">Oignons confits, miel de thym, amandes grillées</span></div>
+        <div class="row"><b>Brochettes de Kefta <span class="ar" lang="ar" dir="rtl">قطبان كفتة</span></b><span class="pr">70 DH</span><span class="d">Bœuf haché aux herbes, frites maison, salade</span></div>
+        <div class="row"><b>Couscous Berbère <span class="ar" lang="ar" dir="rtl">سكسو</span><span class="tag">Vendredi</span></b><span class="pr">80 DH</span><span class="d">Semoule d’orge, sept légumes, petit-lait</span></div>
+      </section>
+
+      <section>
+        <h2>Spécialités <span class="ar" lang="ar" dir="rtl">أطباق خاصة</span></h2>
+        <div class="row"><b>Medfouna <span class="ar" lang="ar" dir="rtl">مدفونة</span></b><span class="pr">60 DH</span><span class="d">Pain farci viande, oignon, épices, cuit dans le sable chaud</span></div>
+        <div class="row"><b>Omelette Berbère <span class="ar" lang="ar" dir="rtl">طاجين البيض</span></b><span class="pr">35 DH</span><span class="d">En tajine, tomate, poivron, cumin</span></div>
+      </section>
+
+      <section>
+        <h2>Douceurs &amp; Thé <span class="ar" lang="ar" dir="rtl">حلويات وأتاي</span></h2>
+        <div class="row"><b>Amlou, Miel &amp; Pain <span class="ar" lang="ar" dir="rtl">أملو</span></b><span class="pr">25 DH</span></div>
+        <div class="row"><b>Thé à la Menthe &amp; Sauge <span class="ar" lang="ar" dir="rtl">أتاي بالشيبة</span></b><span class="pr">25 DH</span><span class="d">La théière, pour deux</span></div>
+      </section>
+    </div>
+  </div>
+
+  <div class="breakfast">
+    <div class="shot" style="background-image:url(../../assets/img/msemen-cooking.jpg)"></div>
+    <div class="shot" style="background-image:url(../../assets/img/tea-pot.jpg); background-position:center 70%"></div>
+    <div class="txt">
+      <h3>Petit-déjeuner Berbère <span class="ar" lang="ar" dir="rtl">فطور أمازيغي</span></h3>
+      <p>Msemen chaud, amlou, miel, huile d’olive, œufs, jus d’orange &amp; thé à la menthe.</p>
+      <div class="pr">45 DH</div>
+    </div>
+  </div>
+
+  <footer>
+    <span>Route du Haut Atlas · Ouvert tous les jours 8h – 22h · Prix en dirhams</span>
+    <span class="ar" lang="ar" dir="rtl">مرحبا بكم — أزول</span>
+  </footer>
+  <div class="credits">Photos Wikimedia Commons : Andre Piquet (CC BY 3.0) · Jon Lean (CC BY-SA 2.0) · Karima El Youbi (CC BY-SA 4.0) · Popo le Chien (CC0) · الحمازي (CC BY-SA 4.0)</div>
+</div>
+
+<div class="toolbar"><a href="../../">← Menus</a><button onclick="print()">Imprimer / PDF</button></div>
+</body>
+</html>

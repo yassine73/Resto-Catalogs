@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Al Bahr — Grillades de poisson, menu imprimable</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Karla:ital,wght@0,400;0,600;0,700;1,400&family=El+Messiri:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/print.css">
+<style>
+  :root { --navy:#13365c; --blue:#2c7fb8; --sky:#e4f0f8; --white:#ffffff; --sand:#f4ead7; --coral:#e0674b; --muted:#5d7189; }
+  .sheet { background:var(--white); color:var(--navy); font-family:'Karla',sans-serif; font-size:10.5pt; line-height:1.3;
+    display:flex; flex-direction:column; border:7mm solid var(--navy); }
+  .ar, [lang="ar"] { font-family:'El Messiri',sans-serif; }
+
+  header { flex-shrink:0; background:var(--navy); color:#fff; text-align:center; padding:0 10mm; position:relative; }
+  header .waves { display:block; width:calc(100% + 20mm); height:7mm; margin:3.5mm -10mm -.4mm; }
+  .est { font-size:8pt; letter-spacing:.4em; color:#9fd0f0; padding-top:4mm; }
+  h1 { font-family:'Yeseva One',serif; font-weight:400; font-size:38pt; letter-spacing:.06em; line-height:1; }
+  .ar-title { font-size:20pt; font-weight:700; color:#9fd0f0; line-height:1.2; }
+  .tag { text-transform:uppercase; letter-spacing:.32em; font-size:8.5pt; color:#b9d3ea; margin-top:1mm; }
+
+  main { flex:1; min-height:0; padding:2mm 9mm 3mm; display:flex; flex-direction:column; justify-content:space-between; }
+  h2 { text-align:center; font-family:'Yeseva One',serif; font-weight:400; font-size:17pt; color:var(--navy); margin-bottom:1.5mm; }
+  h2 .ar { display:block; font-size:11.5pt; color:var(--blue); line-height:1; }
+  h2 .rule { display:flex; align-items:center; justify-content:center; gap:3mm; }
+  h2 .rule::before, h2 .rule::after { content:""; width:22mm; height:0; border-top:.5mm dashed var(--blue); }
+
+  .market { background:var(--sky); border-radius:3mm; padding:3mm 6mm 3.5mm; }
+  .market .intro { text-align:center; font-style:italic; color:var(--muted); font-size:9.5pt; margin:-1mm 0 2.5mm; }
+  .fish { display:grid; grid-template-columns:repeat(4,1fr); gap:2.5mm; }
+  .fish div { background:#fff; border-radius:2mm; padding:1.5mm 2.6mm; text-align:center; border:.3mm solid #c7deef; }
+  .fish b { display:block; font-weight:700; font-size:11pt; }
+  .fish .ar { display:block; color:var(--blue); font-size:10pt; line-height:1.3; }
+  .fish .p { font-family:'Yeseva One',serif; color:var(--coral); font-size:12.5pt; }
+  .fish .p small { font-family:'Karla',sans-serif; color:var(--muted); font-size:8pt; }
+
+  .two { display:grid; grid-template-columns:1fr 1fr; gap:0 9mm; }
+  .row { display:grid; grid-template-columns:1fr auto; gap:0 2mm; padding:1.1mm 0; border-bottom:.3mm solid #e3ebf2; line-height:1.2; }
+  .row:last-child { border-bottom:0; }
+  .row b { font-weight:700; font-size:11pt; }
+  .row .ar { color:var(--blue); font-size:10pt; margin-left:1.5mm; }
+  .row .p { font-family:'Yeseva One',serif; color:var(--coral); font-size:11.5pt; white-space:nowrap; }
+  .row .d { grid-column:1 / -1; color:var(--muted); font-size:9pt; font-style:italic; }
+
+  .platter { background:var(--navy); color:#fff; border-radius:3mm; padding:3mm 7mm; display:grid; grid-template-columns:1fr auto; gap:1mm 8mm; align-items:center; position:relative; overflow:hidden; }
+  .platter h3 { font-family:'Yeseva One',serif; font-weight:400; font-size:17pt; }
+  .platter h3 .ar { font-size:13pt; color:#9fd0f0; margin-left:3mm; }
+  .platter p { font-size:9.8pt; color:#c9dcee; }
+  .platter .p { grid-row:1 / span 2; grid-column:2; width:27mm; height:27mm; border-radius:50%; background:var(--coral); color:#fff;
+    display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; line-height:1; }
+  .platter .p b { font-family:'Yeseva One',serif; font-weight:400; font-size:21pt; white-space:nowrap; }
+  .platter .p b span { font-size:11pt; margin-left:.6mm; }
+  .platter .p small { font-family:'Karla',sans-serif; font-size:7.5pt; letter-spacing:.06em; text-transform:uppercase; margin-top:1.2mm; }
+
+  footer { flex-shrink:0; display:flex; justify-content:space-between; align-items:center; background:var(--sand); padding:3mm 8mm; font-size:9pt; color:var(--navy); }
+  footer b { font-weight:700; }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <header>
+    <div class="est">— DEPUIS 1992 —</div>
+    <h1>AL BAHR</h1>
+    <div class="ar-title" lang="ar">مشاوي البحر</div>
+    <div class="tag">Grillades de poisson · Arrivage du port chaque matin</div>
+    <svg class="waves" viewBox="0 0 200 10" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 5 Q 5 0 10 5 T 20 5 T 30 5 T 40 5 T 50 5 T 60 5 T 70 5 T 80 5 T 90 5 T 100 5 T 110 5 T 120 5 T 130 5 T 140 5 T 150 5 T 160 5 T 170 5 T 180 5 T 190 5 T 200 5 V10 H0 Z" fill="#ffffff"/>
+    </svg>
+  </header>
+
+  <main>
+    <section class="market">
+      <h2><span class="rule">Le Marché du Jour</span><span class="ar" lang="ar">حوت اليوم</span></h2>
+      <p class="intro">Choisissez votre poisson à l’étal, nous le grillons au charbon. Servi avec salade marocaine, frites ou riz.</p>
+      <div class="fish">
+        <div><b>Sardines</b><span class="ar" lang="ar">سردين</span><span class="p">60 <small>DH/kg</small></span></div>
+        <div><b>Rouget</b><span class="ar" lang="ar">السلطان إبراهيم</span><span class="p">180 <small>DH/kg</small></span></div>
+        <div><b>Dorade Royale</b><span class="ar" lang="ar">الدوراد</span><span class="p">200 <small>DH/kg</small></span></div>
+        <div><b>Loup de Mer</b><span class="ar" lang="ar">القاروص</span><span class="p">240 <small>DH/kg</small></span></div>
+        <div><b>Sole</b><span class="ar" lang="ar">الصول</span><span class="p">220 <small>DH/kg</small></span></div>
+        <div><b>Calamars</b><span class="ar" lang="ar">الكلمار</span><span class="p">190 <small>DH/kg</small></span></div>
+        <div><b>Crevettes Royales</b><span class="ar" lang="ar">القمرون الملكي</span><span class="p">320 <small>DH/kg</small></span></div>
+        <div><b>Langouste</b><span class="ar" lang="ar">لانكوست</span><span class="p">Selon <small>arrivage</small></span></div>
+      </div>
+    </section>
+
+    <section class="two">
+      <div>
+        <h2><span class="rule">Entrées</span><span class="ar" lang="ar">المقبلات</span></h2>
+        <div class="row"><b>Soupe de Poisson <span class="ar" lang="ar">شوربة الحوت</span></b><span class="p">35 DH</span><span class="d">Rouille, croûtons, vermicelles</span></div>
+        <div class="row"><b>Salade Marocaine <span class="ar" lang="ar">سلاطة</span></b><span class="p">20 DH</span><span class="d">Tomate, oignon, poivron, cumin</span></div>
+        <div class="row"><b>Kefta de Sardines <span class="ar" lang="ar">كفتة السردين</span></b><span class="p">40 DH</span><span class="d">Boulettes à la chermoula, sauce tomate</span></div>
+        <div class="row"><b>Huîtres de Oualidia <span class="ar" lang="ar">محار</span></b><span class="p">90 DH</span><span class="d">La demi-douzaine, citron &amp; échalote</span></div>
+        <div class="row"><b>Salade de Poulpe <span class="ar" lang="ar">سلاطة الأخطبوط</span></b><span class="p">55 DH</span><span class="d">Citron, persil, huile d’olive</span></div>
+      </div>
+      <div>
+        <h2><span class="rule">Plats</span><span class="ar" lang="ar">الأطباق</span></h2>
+        <div class="row"><b>Tajine de Poisson <span class="ar" lang="ar">طاجين الحوت</span></b><span class="p">95 DH</span><span class="d">Chermoula, pommes de terre, olives</span></div>
+        <div class="row"><b>Friture Mixte <span class="ar" lang="ar">قلية مخلطة</span></b><span class="p">85 DH</span><span class="d">Calamars, crevettes, petits poissons</span></div>
+        <div class="row"><b>Pastilla Fruits de Mer <span class="ar" lang="ar">بسطيلة الحوت</span></b><span class="p">110 DH</span><span class="d">Crevettes, calamars, vermicelles</span></div>
+        <div class="row"><b>Crevettes Pil-Pil <span class="ar" lang="ar">قمرون بيل بيل</span></b><span class="p">80 DH</span><span class="d">Ail, piment, huile d’olive, en cassolette</span></div>
+        <div class="row"><b>Paëlla Marocaine <span class="ar" lang="ar">باييلا</span></b><span class="p">120 DH</span><span class="d">Pour une personne · safran, fruits de mer</span></div>
+      </div>
+    </section>
+
+    <section class="platter">
+      <h3>Plateau du Pêcheur <span class="ar" lang="ar">صينية البحار</span></h3>
+      <div class="p"><b>390<span>DH</span></b><small>2 personnes</small></div>
+      <p>Dorade, sardines, crevettes royales et calamars grillés, servis avec salades marocaines, riz, frites et thé à la menthe.</p>
+    </section>
+
+    <section class="two">
+      <div>
+        <h2><span class="rule">Desserts</span><span class="ar" lang="ar">الحلويات</span></h2>
+        <div class="row"><b>Oranges à la Cannelle <span class="ar" lang="ar">ليمون بالقرفة</span></b><span class="p">20 DH</span></div>
+        <div class="row"><b>Pastilla au Lait <span class="ar" lang="ar">بسطيلة بالحليب</span></b><span class="p">35 DH</span></div>
+        <div class="row"><b>Salade de Fruits <span class="ar" lang="ar">سلاطة الفواكه</span></b><span class="p">25 DH</span></div>
+      </div>
+      <div>
+        <h2><span class="rule">Boissons</span><span class="ar" lang="ar">المشروبات</span></h2>
+        <div class="row"><b>Thé à la Menthe <span class="ar" lang="ar">أتاي</span></b><span class="p">15 DH</span></div>
+        <div class="row"><b>Jus d’Orange Frais <span class="ar" lang="ar">عصير ليمون</span></b><span class="p">18 DH</span></div>
+        <div class="row"><b>Soda · Eau Minérale <span class="ar" lang="ar">مشروبات</span></b><span class="p">10 DH</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer><span><b>Quai du Port</b> · Ouvert tous les jours 12h – 22h30 · Prix en dirhams TTC</span><span lang="ar" class="ar" dir="rtl">مرحبا بكم</span></footer>
+</div>
+
+<div class="toolbar"><a href="../../">← Menus</a><button onclick="print()">Imprimer / PDF</button></div>
+</body>
+</html>

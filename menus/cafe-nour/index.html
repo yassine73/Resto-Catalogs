@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Café Nour — Petit-déjeuner, menu imprimable</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Jost:wght@400;500;600&family=Tajawal:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/print.css">
+<style>
+  :root { --bg:#fbf5ee; --terra:#c4623f; --mint:#2f7a68; --mint-l:#dcefe8; --rose:#f3d9cc; --ink:#2b2522; --muted:#7c706a; }
+  .sheet { background:var(--bg); color:var(--ink); font-family:'Jost',sans-serif; font-size:10.5pt; line-height:1.3; padding:9mm 13mm 8mm;
+    display:flex; flex-direction:column; justify-content:space-between; }
+  .ar, [lang="ar"] { font-family:'Tajawal',sans-serif; }
+
+  /* soft corner shapes */
+  .sheet::before { content:""; position:absolute; top:-30mm; left:-30mm; width:90mm; height:90mm; border-radius:50%; background:var(--rose); z-index:0; }
+  .sheet::after { content:""; position:absolute; bottom:-35mm; right:-25mm; width:95mm; height:95mm; border-radius:50%; background:var(--mint-l); z-index:0; }
+  .sheet > * { position:relative; z-index:1; }
+
+  header { text-align:center; }
+  .sun { width:16mm; height:8mm; margin:0 auto 2mm; border-radius:16mm 16mm 0 0; background:var(--terra); position:relative; }
+  .sun::after { content:""; position:absolute; left:-4mm; right:-4mm; bottom:-1mm; height:.8mm; background:var(--ink); border-radius:1mm; }
+  h1 { font-family:'DM Serif Display',serif; font-weight:400; font-size:40pt; line-height:1; }
+  h1 em { color:var(--terra); }
+  .ar-title { font-size:17pt; color:var(--mint); font-weight:700; }
+  .tagline { text-transform:uppercase; letter-spacing:.3em; font-size:8.5pt; color:var(--muted); margin-top:1.5mm; }
+
+  h2 { font-family:'DM Serif Display',serif; font-weight:400; font-size:17pt; white-space:nowrap; display:flex; align-items:baseline; gap:3mm; margin-bottom:2.5mm; }
+  h2 .ar { font-size:12pt; color:var(--terra); font-weight:700; }
+  h2::after { content:""; flex:1; height:.4mm; background:var(--ink); opacity:.15; transform:translateY(-1.5mm); }
+
+  .formulas { display:grid; grid-template-columns:repeat(4,1fr); gap:3.5mm; }
+  .f { background:#fff; border-radius:4mm; padding:4mm 3.6mm 3.6mm; border-top:2mm solid var(--terra); display:flex; flex-direction:column; border:.3mm solid #eadfd6; border-top:2mm solid var(--terra); }
+  .f:nth-child(2) { border-top-color:var(--mint); } .f:nth-child(4) { border-top-color:var(--mint); }
+  .f h3 { font-family:'DM Serif Display',serif; font-weight:400; font-size:14.5pt; line-height:1.05; }
+  .f .ar { color:var(--muted); font-size:10pt; }
+  .f ul { list-style:none; margin:1.5mm 0 2mm; font-size:9.3pt; color:var(--muted); flex:1; }
+  .f li { padding:.3mm 0; }
+  .f li::before { content:"· "; color:var(--terra); font-weight:600; }
+  .f .p { font-family:'DM Serif Display',serif; font-size:17pt; color:var(--terra); }
+  .f:nth-child(even) .p { color:var(--mint); }
+
+  .two { display:grid; grid-template-columns:1fr 1fr; gap:0 9mm; }
+  .row { display:grid; grid-template-columns:1fr auto; gap:0 3mm; padding:1.1mm 0; line-height:1.2; border-bottom:.25mm dotted #cdbfb5; }
+  .row:last-child { border-bottom:0; }
+  .row b { font-weight:600; font-size:11pt; }
+  .row b .ar { font-weight:500; color:var(--mint); font-size:10pt; margin-left:1.5mm; }
+  .row .p { font-weight:600; color:var(--terra); white-space:nowrap; }
+  .row .d { grid-column:1 / -1; color:var(--muted); font-size:9pt; }
+
+  .toppings { margin-top:2mm; background:var(--mint); color:#fff; border-radius:3mm; padding:2.4mm 4mm; font-size:9.5pt; }
+  .toppings b { font-weight:600; }
+
+  footer { flex-shrink:0; display:flex; justify-content:space-between; align-items:flex-end; font-size:9pt; color:var(--muted); border-top:.3mm solid rgba(0,0,0,.15); padding-top:3mm; }
+  footer .hours { font-family:'DM Serif Display',serif; font-size:13pt; color:var(--ink); }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <header>
+    <div class="sun"></div>
+    <h1>Café <em>Nour</em></h1>
+    <div class="ar-title" lang="ar">مقهى النور</div>
+    <div class="tagline">Petit-déjeuner marocain · Pâtisserie · Jus frais</div>
+  </header>
+
+  <section>
+    <h2>Nos Formules <span class="ar" lang="ar">الفطور</span></h2>
+    <div class="formulas">
+      <div class="f"><h3>Beldi</h3><div class="ar" lang="ar">فطور بلدي</div>
+        <ul><li>Msemen &amp; harcha</li><li>Huile d’olive, olives</li><li>Amlou, miel, jben</li><li>Œufs au khlii</li><li>Thé à la menthe</li><li>Jus d’orange</li></ul><div class="p">45 DH</div></div>
+      <div class="f"><h3>Fassi</h3><div class="ar" lang="ar">فطور فاسي</div>
+        <ul><li>Beghrir, miel &amp; beurre</li><li>Bissara chaude</li><li>Pain &amp; huile d’olive</li><li>Œuf dur, cumin</li><li>Café ou thé</li><li>Jus d’orange</li></ul><div class="p">40 DH</div></div>
+      <div class="f"><h3>Continental</h3><div class="ar" lang="ar">فطور كلاسيكي</div>
+        <ul><li>Croissant &amp; pain au chocolat</li><li>Baguette, beurre, confiture</li><li>Omelette nature</li><li>Café au lait</li><li>Jus d’orange</li></ul><div class="p">38 DH</div></div>
+      <div class="f"><h3>Healthy</h3><div class="ar" lang="ar">فطور صحي</div>
+        <ul><li>Yaourt, granola maison</li><li>Fruits de saison</li><li>Pain complet, avocat</li><li>Œuf poché</li><li>Smoothie au choix</li></ul><div class="p">50 DH</div></div>
+    </div>
+  </section>
+
+  <section class="two">
+    <div>
+      <h2>Crêpes Marocaines <span class="ar" lang="ar">الملاوي</span></h2>
+      <div class="row"><b>Msemen <span class="ar" lang="ar">مسمن</span></b><span class="p">8 DH</span><span class="d">Feuilleté carré, cuit sur plaque</span></div>
+      <div class="row"><b>Beghrir <span class="ar" lang="ar">بغرير</span></b><span class="p">6 DH</span><span class="d">Crêpe mille-trous à la semoule</span></div>
+      <div class="row"><b>Harcha <span class="ar" lang="ar">حرشة</span></b><span class="p">6 DH</span><span class="d">Galette de semoule au beurre</span></div>
+      <div class="row"><b>Meloui <span class="ar" lang="ar">ملوي</span></b><span class="p">8 DH</span><span class="d">Crêpe roulée en spirale</span></div>
+      <div class="row"><b>Msemen Farci <span class="ar" lang="ar">مسمن معمر</span></b><span class="p">15 DH</span><span class="d">Kefta, oignons, persil, épices</span></div>
+      <div class="toppings"><b>Garnitures +5 DH :</b> miel &amp; beurre · amlou · fromage · confiture · Nutella</div>
+    </div>
+    <div>
+      <h2>Œufs &amp; Salé <span class="ar" lang="ar">البيض</span></h2>
+      <div class="row"><b>Œufs au Khlii <span class="ar" lang="ar">بيض بالخليع</span></b><span class="p">30 DH</span><span class="d">Viande séchée confite, servi en tajine</span></div>
+      <div class="row"><b>Tajine d’Œufs Berbère <span class="ar" lang="ar">طاجين البيض</span></b><span class="p">28 DH</span><span class="d">Tomate, poivron, oignon, cumin</span></div>
+      <div class="row"><b>Omelette Fromage <span class="ar" lang="ar">أومليط</span></b><span class="p">22 DH</span><span class="d">Avec pain et olives</span></div>
+      <div class="row"><b>Bissara <span class="ar" lang="ar">بيصارة</span></b><span class="p">15 DH</span><span class="d">Fèves, huile d’olive, cumin, pain</span></div>
+      <div class="row"><b>Assiette Jben &amp; Olives <span class="ar" lang="ar">جبن وزيتون</span></b><span class="p">20 DH</span><span class="d">Fromage frais du terroir, thym</span></div>
+    </div>
+  </section>
+
+  <section class="two">
+    <div>
+      <h2>Boissons Chaudes <span class="ar" lang="ar">مشروبات ساخنة</span></h2>
+      <div class="row"><b>Thé à la Menthe <span class="ar" lang="ar">أتاي</span></b><span class="p">10 / 25 DH</span><span class="d">Verre / théière</span></div>
+      <div class="row"><b>Café Noir · Nous-Nous <span class="ar" lang="ar">قهوة · نص نص</span></b><span class="p">10 DH</span></div>
+      <div class="row"><b>Café Cassé · Crème <span class="ar" lang="ar">قهوة كاسي</span></b><span class="p">12 DH</span></div>
+      <div class="row"><b>Lait Chaud aux Épices <span class="ar" lang="ar">حليب بالعطرية</span></b><span class="p">12 DH</span><span class="d">Cannelle, gingembre, fleur d’oranger</span></div>
+    </div>
+    <div>
+      <h2>Jus Frais <span class="ar" lang="ar">عصائر</span></h2>
+      <div class="row"><b>Orange Pressée <span class="ar" lang="ar">ليمون</span></b><span class="p">12 DH</span></div>
+      <div class="row"><b>Avocat Fruits Secs <span class="ar" lang="ar">أفوكا</span></b><span class="p">22 DH</span><span class="d">Avocat, lait, dattes, amandes</span></div>
+      <div class="row"><b>Panaché <span class="ar" lang="ar">بناشي</span></b><span class="p">18 DH</span><span class="d">Banane, pomme, fraise, lait</span></div>
+      <div class="row"><b>Smoothie Vert <span class="ar" lang="ar">سموذي</span></b><span class="p">20 DH</span><span class="d">Épinards, pomme, gingembre, citron</span></div>
+    </div>
+  </section>
+
+  <footer>
+    <div><span class="hours">Tous les jours · 7h00 – 13h00</span><br>Avenue des Orangers · Prix TTC en dirhams</div>
+    <div style="text-align:right"><span lang="ar" class="ar" style="font-size:11pt;color:var(--mint)">صباح الخير وبالصحة</span><br>Wi-Fi : CafeNour</div>
+  </footer>
+</div>
+
+<div class="toolbar"><a href="../../">← Menus</a><button onclick="print()">Imprimer / PDF</button></div>
+</body>
+</html>
