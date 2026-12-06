@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="size" content="1080x1350">
+<link rel="stylesheet" href="social.css"><script src="brand.js"></script>
+<style>
+  .head { position:absolute; left:70px; right:70px; top:70px; text-align:center; }
+  .head .kicker { color:var(--terra); }
+  .head .h1 { font-size:72px; color:var(--green); margin-top:14px; }
+  .head .h1 em { color:var(--terra); }
+  .head .ar-big { color:var(--green); font-size:40px; margin-top:6px; }
+  .grid { position:absolute; left:60px; right:60px; top:370px; display:flex; flex-wrap:wrap; justify-content:center; gap:34px 26px; }
+  .it { width:220px; text-align:center; }
+  .it img { width:220px; height:311px; object-fit:cover; object-position:top; border-radius:5px; display:block;
+    box-shadow:0 16px 30px rgba(18,60,51,.28), 0 3px 8px rgba(0,0,0,.15); }
+  .it b { display:block; margin-top:16px; font:700 21px 'Inter'; color:var(--green); }
+  .it span { display:block; font:600 18px 'Cairo'; color:var(--terra); direction:rtl; }
+  .foot { position:absolute; left:70px; right:70px; bottom:56px; display:flex; justify-content:space-between; align-items:center; color:var(--green); }
+  .foot .wa { font:800 28px 'Inter'; color:var(--green); }
+  .foot .wa small { display:block; font:600 18px 'Inter'; color:var(--terra); text-align:right; letter-spacing:.06em; text-transform:uppercase; }
+</style></head>
+<body><div class="canvas post bg-cream">
+  <div class="head">
+    <div class="kicker">Notre collection</div>
+    <div class="h1">7 styles. <em>Un pour chaque</em><br>restaurant.</div>
+    <div class="ar-big" lang="ar">ستيل خاص لكل مطعم</div>
+  </div>
+
+  <div class="grid">
+    <div class="it"><img src="img/menus/dar-zitoun.png" alt=""><b>Restaurant traditionnel</b><span>مطعم تقليدي</span></div>
+    <div class="it"><img src="img/menus/snack-al-baraka.png" alt=""><b>Snack &amp; fast-food</b><span>سناك</span></div>
+    <div class="it"><img src="img/menus/cafe-nour.png" alt=""><b>Café &amp; petit-déj</b><span>مقهى</span></div>
+    <div class="it"><img src="img/menus/al-bahr.png" alt=""><b>Poisson &amp; grillades</b><span>مشاوي البحر</span></div>
+    <div class="it"><img src="img/menus/ftour-dar-yasmine.png" alt=""><b>Menu Ramadan</b><span>فطور رمضان</span></div>
+    <div class="it"><img src="img/menus/auberge-ait-atlas.png" alt=""><b>Cuisine berbère</b><span>مطبخ أمازيغي</span></div>
+    <div class="it"><img src="img/menus/patisserie-lalla-zahra.png" alt=""><b>Pâtisserie</b><span>حلويات</span></div>
+  </div>
+
+  <div class="foot">
+    <div class="brand"><div class="logo">M</div><div><div class="n" data-b="name"></div><div class="h" data-b="instagram"></div></div></div>
+    <div class="wa"><small>WhatsApp</small><span data-b="whatsapp"></span></div>
+  </div>
+</div></body></html>

@@ -1,0 +1,45 @@
+/* Shared look for the social posts (Instagram / Facebook). */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Inter:wght@400;500;700;800&family=Cairo:wght@600;700;800&display=swap');
+
+:root {
+  --green:#123c33; --green-2:#1b5144; --gold:#d8a64d; --gold-l:#f1d39a;
+  --cream:#f7efe0; --ink:#1c1a17; --terra:#c25a35; --wa:#25d366;
+}
+* { box-sizing:border-box; margin:0; padding:0; }
+html, body { overflow:hidden; }
+body { font-family:'Inter',sans-serif; color:var(--ink); }
+.ar, [lang="ar"] { font-family:'Cairo',sans-serif; direction:rtl; unicode-bidi:isolate; }
+
+.canvas { position:relative; overflow:hidden; }
+.post  { width:1080px; height:1350px; }
+.story { width:1080px; height:1920px; }
+
+/* deep green background with faint zellige stars */
+.bg-green { background:
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90'%3E%3Cg fill='none' stroke='%23d8a64d' stroke-opacity='.10' stroke-width='1.4'%3E%3Crect x='25' y='25' width='40' height='40'/%3E%3Crect x='25' y='25' width='40' height='40' transform='rotate(45 45 45)'/%3E%3C/g%3E%3C/svg%3E"),
+  radial-gradient(ellipse at 50% 30%, var(--green-2), var(--green) 70%); color:var(--cream); }
+.bg-cream { background:var(--cream); }
+
+/* brand bar */
+.brand { display:flex; align-items:center; gap:16px; }
+.brand .logo { width:58px; height:58px; border-radius:50%; background:var(--gold); color:var(--green);
+  display:grid; place-items:center; font:800 30px 'Playfair Display',serif; }
+.brand .n { font:700 26px 'Inter'; letter-spacing:.02em; }
+.brand .h { font:500 20px 'Inter'; opacity:.75; }
+
+/* menu mockup: a printed sheet with a soft shadow */
+.mock { position:absolute; display:block; border-radius:6px; background:#fff;
+  box-shadow:0 30px 60px rgba(0,0,0,.35), 0 8px 18px rgba(0,0,0,.25); }
+
+.kicker { font:700 22px 'Inter'; letter-spacing:.3em; text-transform:uppercase; color:var(--gold); }
+.h1 { font:800 84px/1.02 'Playfair Display',serif; letter-spacing:-.01em; }
+.h1 em { font-style:italic; color:var(--gold); }
+.ar-big { font:800 52px/1.35 'Cairo',sans-serif; color:var(--gold); }
+
+/* WhatsApp call to action */
+.cta { display:flex; align-items:center; justify-content:space-between; gap:24px;
+  background:var(--wa); color:#fff; border-radius:999px; padding:20px 30px 20px 22px; }
+.cta .ic { width:62px; height:62px; border-radius:50%; background:#fff; display:grid; place-items:center; flex-shrink:0; }
+.cta .t { flex:1; font:800 30px 'Inter'; line-height:1.1; }
+.cta .t small { display:block; font:600 21px 'Cairo'; opacity:.95; }
+.cta .num { font:800 34px 'Inter'; white-space:nowrap; }

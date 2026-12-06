@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="size" content="1080x1350">
+<link rel="stylesheet" href="social.css"><script src="brand.js"></script>
+<style>
+  .head { position:absolute; left:60px; right:60px; top:64px; text-align:center; }
+  .head .h1 { font-size:68px; margin-top:12px; }
+  .head .ar-big { font-size:38px; margin-top:2px; }
+  .lab { position:absolute; top:395px; font:800 26px 'Inter'; letter-spacing:.2em; text-transform:uppercase; padding:10px 22px; border-radius:999px; }
+  .lab.a { left:110px; background:#5d5d5d; color:#fff; }
+  .lab.b { right:110px; background:var(--gold); color:var(--green); }
+  .lab small { font:700 20px 'Cairo'; letter-spacing:0; margin-left:8px; }
+
+  /* the "before": a plain word-processor menu */
+  .before { position:absolute; left:55px; top:470px; width:430px; height:608px; background:#fff; color:#111; transform:rotate(-3deg);
+    font-family:'Times New Roman',Times,serif; padding:34px 36px; box-shadow:0 26px 50px rgba(0,0,0,.35); filter:saturate(.6) brightness(.96); }
+  .before h4 { text-align:center; font-size:30px; text-decoration:underline; font-weight:700; }
+  .before p { font-size:17px; margin-top:10px; line-height:1.25; }
+  .before .s { font-weight:700; text-decoration:underline; margin-top:18px; font-size:19px; }
+  .before .cross { position:absolute; right:-18px; top:-18px; width:64px; height:64px; border-radius:50%; background:#d03b2f; color:#fff; display:grid; place-items:center; font:800 36px 'Inter'; transform:rotate(3deg); }
+
+  .arrow { position:absolute; left:500px; top:730px; width:80px; height:80px; border-radius:50%; background:var(--gold); color:var(--green); display:grid; place-items:center; font:800 44px 'Inter'; z-index:3; }
+  .mock { width:440px; right:55px; top:465px; transform:rotate(3deg); }
+  .mock-ok { position:absolute; right:30px; top:448px; width:64px; height:64px; border-radius:50%; background:var(--wa); color:#fff; display:grid; place-items:center; font:800 36px 'Inter'; z-index:3; }
+
+  .bottom { position:absolute; left:70px; right:70px; bottom:60px; }
+</style></head>
+<body><div class="canvas post bg-green">
+  <div class="head">
+    <div class="kicker">Avant / Après</div>
+    <div class="h1">Même carte.<br><em>Autre impression.</em></div>
+    <div class="ar-big" lang="ar">نفس المنيو… ولكن بشكل آخر</div>
+  </div>
+
+  <div class="lab a">Avant <small lang="ar">قبل</small></div>
+  <div class="lab b">Après <small lang="ar">بعد</small></div>
+
+  <div class="before">
+    <div class="cross">✕</div>
+    <h4>MENU</h4>
+    <p class="s">Entrées</p>
+    <p>Harira ........................... 35 dh<br>Bissara ........................... 30 dh<br>Salade marocaine ........... 55dh<br>Zaalouk ......................... 35 DH</p>
+    <p class="s">Tajines</p>
+    <p>Tajine agneau pruneaux ..... 120 dh<br>Tajine poulet citron .......... 95 dh<br>Tajine kefta oeufs ............. 80dh<br>Tajine poisson ................. 110 dh<br>Tajine légumes ................. 70 dh</p>
+    <p class="s">Boissons</p>
+    <p>Thé ......... 20dh &nbsp;&nbsp; Café ......... 15dh<br>Jus d'orange ........................ 20 dh</p>
+  </div>
+
+  <div class="arrow">→</div>
+  <img class="mock" src="img/menus/dar-zitoun.png" alt="">
+  <div class="mock-ok">✓</div>
+
+  <div class="bottom">
+    <div class="cta">
+      <div class="ic"><svg width="36" height="36" viewBox="0 0 24 24"><path fill="#25d366" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></div>
+      <div class="t">Envoyez-nous votre menu actuel<small lang="ar">صيفط لينا المنيو ديالك دابا</small></div>
+      <div class="num" data-b="whatsapp"></div>
+    </div>
+  </div>
+</div></body></html>

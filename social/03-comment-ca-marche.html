@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="size" content="1080x1350">
+<link rel="stylesheet" href="social.css"><script src="brand.js"></script>
+<style>
+  .head { position:absolute; left:70px; right:70px; top:70px; }
+  .head .h1 { font-size:74px; margin-top:14px; }
+  .head .ar-big { font-size:40px; margin-top:4px; }
+  .steps { position:absolute; left:70px; width:560px; top:420px; display:flex; flex-direction:column; gap:62px; }
+  .st { display:flex; gap:24px; align-items:flex-start; }
+  .st .n { flex-shrink:0; width:84px; height:84px; border-radius:50%; background:var(--gold); color:var(--green); display:grid; place-items:center; font:800 42px 'Playfair Display'; }
+  .st b { display:block; font:800 32px/1.15 'Inter'; }
+  .st p { font:400 22px/1.35 'Inter'; color:#d6e2dc; margin-top:6px; }
+  .st .ar { display:block; font:700 22px 'Cairo'; color:var(--gold-l); margin-top:2px; text-align:left; }
+  .mock { width:400px; right:36px; top:450px; transform:rotate(6deg); }
+  .incl { position:absolute; left:70px; right:70px; bottom:70px; border-top:2px solid rgba(216,166,77,.5); padding-top:30px;
+    display:grid; grid-template-columns:1fr 1fr 1fr; gap:16px 20px; }
+  .incl div { font:700 23px 'Inter'; display:flex; gap:10px; align-items:center; }
+  .incl div::before { content:"✓"; flex-shrink:0; width:34px; height:34px; border-radius:50%; background:var(--wa); color:#fff; display:grid; place-items:center; font:800 20px 'Inter'; }
+</style></head>
+<body><div class="canvas post bg-green">
+  <div class="head">
+    <div class="kicker">Comment ça marche</div>
+    <div class="h1">Votre nouveau menu<br>en <em><span data-b="delay"></span>.</em></div>
+    <div class="ar-big" lang="ar">منيو جديد فـ 3 خطوات ساهلين</div>
+  </div>
+
+  <div class="steps">
+    <div class="st"><div class="n">1</div><div><b>Envoyez votre carte</b><p>Une simple photo de votre menu actuel sur WhatsApp.</p><span class="ar" lang="ar">صيفط لينا تصويرة المنيو ديالك</span></div></div>
+    <div class="st"><div class="n">2</div><div><b>On crée votre design</b><p>Aux couleurs de votre restaurant, en français et en arabe.</p><span class="ar" lang="ar">كنصاوبو ليك ديزاين على حساب المطعم ديالك</span></div></div>
+    <div class="st"><div class="n">3</div><div><b>Vous imprimez</b><p>Un PDF A4 prêt pour l’imprimerie, et une version pour Instagram.</p><span class="ar" lang="ar">كتوصلك نسخة واجدة للطباعة</span></div></div>
+  </div>
+
+  <img class="mock" src="img/menus/cafe-nour.png" alt="">
+
+  <div class="incl">
+    <div>Français + arabe</div>
+    <div>PDF A4 prêt</div>
+    <div>Retouches incluses</div>
+    <div>Vos couleurs</div>
+    <div>Photos des plats</div>
+    <div>QR code menu</div>
+  </div>
+</div></body></html>
